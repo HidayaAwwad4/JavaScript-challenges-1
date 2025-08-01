@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>challenge 16</title>
+</head>
+<body>
+  <h1>Check the Console for Default Parameters</h1>
+</body>
+<script>
+  function sum(a = 10, b = 5) {
+    return a + b;
+  }
+
+  console.log(sum());        // 15 (10 + 5)
+  console.log(sum(7));       // 12 (7 + 5)
+  console.log(sum(3, 4));    // 7  (3 + 4)
+</script>
+</html>

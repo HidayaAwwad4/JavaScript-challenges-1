@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>challenge 3</title>
+</head>
+<body>
+  <h1>Check the Console</h1>
+</body>
+<script>
+  function detectType(value) {
+    return typeof value;
+  }
+
+  console.log(detectType("Hello"));     // string
+  console.log(detectType(123));         // number
+  console.log(detectType(true));        // boolean
+  console.log(detectType({}));          // object
+  console.log(detectType(undefined));   // undefined
+  console.log(detectType(null));        // object
+  console.log(detectType([1, 2, 3]));   // object
+</script>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>challenge 20</title>
+</head>
+<body>
+  <h1>Check the Console for Sum of Array</h1>
+</body>
+<script>
+  function sumArray(arr) {
+    return arr.reduce((total, num) => total + num, 0);
+  }
+
+  const numbers = [1, 2, 3, 4, 5];
+  console.log("Sum:", sumArray(numbers)); // Sum: 15
+</script>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>challenge 7</title>
+</head>
+<body>
+  <h1>Check the Console for null and undefined</h1>
+</body>
+<script>
+  function checkValue(value) {
+    if (value === null) {
+      return "Value is null";
+    } else if (value === undefined) {
+      return "Value is undefined";
+    } else {
+      return "Value is defined";
+    }
+  }
+
+  console.log(checkValue(null));
+  console.log(checkValue(undefined));
+  console.log(checkValue(0));
+</script>
+</html>

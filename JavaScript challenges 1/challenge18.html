@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>challenge 18</title>
+</head>
+<body>
+  <h1>Check the Console for Object Methods</h1>
+</body>
+<script>
+  const book = {
+    title: "JavaScript Basics",
+    author: "Hadiya",
+    pages: 250,
+    description: function() {
+      console.log(`${this.title} by ${this.author} has ${this.pages} pages.`);
+    }
+  };
+
+  book.description();
+</script>
+</html>

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>challenge 14</title>
+</head>
+<body>
+  <h1>Check the Console for Switch Statement</h1>
+</body>
+<script>
+  function getDayName(dayNumber) {
+    switch(dayNumber) {
+      case 1:
+        return "Monday";
+      case 2:
+        return "Tuesday";
+      case 3:
+        return "Wednesday";
+      case 4:
+        return "Thursday";
+      case 5:
+        return "Friday";
+      case 6:
+        return "Saturday";
+      case 7:
+        return "Sunday";
+      default:
+        return "Invalid day number";
+    }
+  }
+
+  console.log(getDayName(1)); // Monday
+  console.log(getDayName(5)); // Friday
+  console.log(getDayName(8)); // Invalid day number
+</script>
+</html>

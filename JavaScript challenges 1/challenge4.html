@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>challenge 4</title>
+</head>
+<body>
+  <h1>Check the Console for Arithmetic Operations</h1>
+</body>
+<script>
+  function arithmeticOperations(a, b) {
+    return {
+      sum: a + b,
+      difference: a - b,
+      product: a * b,
+      quotient: a / b
+    };
+  }
+
+  let result = arithmeticOperations(10, 2);
+  console.log("Sum:", result.sum);             // 12
+  console.log("Difference:", result.difference); // 8
+  console.log("Product:", result.product);       // 20
+  console.log("Quotient:", result.quotient);     // 5
+</script>
+</html>
